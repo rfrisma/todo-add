@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <div class="container">
+    <h1>My To-Do List</h1>
+    <input type="text" class="todo-input" placeholder="Enter a task...">
+    <button class="add-btn">Add Task</button>
+    <p class="error-message">Please enter a task!</p>
+
+    <ul class="todo-list">
+      <li class="todo-item">
+        <span class="todo-text">Example Task</span>
+        <button class="edit-btn">Edit</button>
+        <button class="delete-btn">Delete</button>
+      </li>
+    </ul>
+
+    <div class="pagination">
+      <button class="pagination-btn" disabled>Prev</button>
+      <button class="pagination-btn">1</button>
+      <button class="pagination-btn">2</button>
+      <button class="pagination-btn">Next</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
